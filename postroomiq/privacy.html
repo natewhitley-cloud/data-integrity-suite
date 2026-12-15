@@ -139,8 +139,12 @@
       <tr><td>Healthchecks.io (SIA Monkey See Monkey Do, Latvia)</td><td>Alerting us if the scheduled maintenance job does not run</td><td>A success or failure signal only; no account or personal data</td></tr>
       <tr><td>Northwest Registered Agent (United States)</td><td>Hosting our support@alpenglowsoftware.com mailbox, which receives support email and the App's operations alerts and daily summary</td><td>Support email you send us; operations emails with monday.com account and user IDs, plans, counts, and record IDs</td></tr>
       <tr><td>Google (Gmail)</td><td>Our support mailbox is forwarded to a Gmail inbox, where our team reads it</td><td>The same email as our support mailbox</td></tr>
+      <tr><td>Google (www.googleapis.com)</td><td>Verifying that scheduled calls to our server really come from monday code's scheduler: monday code signs them with a Google-issued token, and our server downloads Google's public signing keys to check it</td><td>None: the server only downloads Google's public keys; no account or personal data is sent</td></tr>
     </tbody>
   </table>
+  <h3>Domains the App connects to</h3>
+  <p><strong>The App's interface (the board view in monday.com):</strong> only our server (on monday code) and the monday.com API (api.monday.com). Its Content Security Policy blocks every other domain, so it loads no analytics, monitoring, advertising, or tracking scripts, and no fonts or images from other sites.</p>
+  <p><strong>Our server:</strong> the monday.com API and sign-in (api.monday.com, auth.monday.com) to read and write your boards and connect users; Anthropic (api.anthropic.com) for AI extraction; Resend (api.resend.com) to fetch received emails and send our operations alerts; and Google (www.googleapis.com) to verify monday code's scheduled calls. It uses no analytics, monitoring, error-tracking, or advertising services.</p>
   <p>Apart from the services above, the App uses no other third-party services, domains, analytics, or sub-processors. Before we add or replace a sub-processor that processes your data, we will give at least 15 days' notice by email to your account's admin contact or in the App, and update this list. If you object, you can tell us why and we will try to address it; if we cannot, you may uninstall the App before the change takes effect.</p>
 
   <h2>5. Data Retention</h2>
